@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>XV Años | Wendy Pamela</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bloqueado">
+
+    <!-- CORTINA / PORTADA -->
+    <header class="portada" id="inicio" aria-label="Portada de invitación">
+
+        <div class="estrellas">✦ ✧ ✦ ✧</div>
+
+        <div class="portada-contenido">
+
+            <p class="subtitulo">UNA NOCHE PARA RECORDAR</p>
+
+            <h1>
+                Wendy Pamela
+                <span>Téllez Hernández</span>
+            </h1>
+
+            <h2>MIS XV AÑOS</h2>
+
+            <p class="fecha" id="fecha-portada">
+                FECHA POR CONFIRMAR
+            </p>
+
+            <button type="button" id="abrirInvitacion">
+                ✧ Abrir invitación ✧
+            </button>
+
+            <p id="estado-musica">
+                Toca para abrir y activar la música
+            </p>
+
+        </div>
+    </header>
+
+    <!-- BOTÓN FLOTANTE DE MÚSICA (aparece al abrir la cortina) -->
+    <button type="button" id="btnMusicaFlotante" class="musica-flotante oculto" aria-label="Controlar música">
+        ♫ Pausar música
+    </button>
+
+    <audio id="musica" loop preload="auto">
+        <source src="Audios/El Vals De Las Mariposas.mp3" type="audio/mpeg">
+    </audio>
+
+    <main id="contenido-invitacion">
+
+        <!-- MENSAJE -->
+        <section class="apartado" id="mensaje">
+            <p class="etiqueta">CON MUCHA ILUSIÓN</p>
+            <h2>¡Estás invitado!</h2>
+            <p>
+                Hay momentos que se vuelven inolvidables
+                cuando los compartimos con las personas
+                que queremos. Acompáñame a celebrar una noche muy especial.
+            </p>
+        </section>
+
+        <!-- CUENTA REGRESIVA -->
+        <section class="apartado">
+            <p class="etiqueta">LA CUENTA REGRESIVA COMIENZA</p>
+            <h2>Falta muy poco</h2>
+
+            <div class="contador">
+                <div class="tiempo">
+                    <strong id="dias">00</strong>
+                    <span>Días</span>
+                </div>
+                <div class="tiempo">
+                    <strong id="horas">00</strong>
+                    <span>Horas</span>
+                </div>
+                <div class="tiempo">
+                    <strong id="minutos">00</strong>
+                    <span>Minutos</span>
+                </div>
+                <div class="tiempo">
+                    <strong id="segundos">00</strong>
+                    <span>Segundos</span>
+                </div>
+            </div>
+
+            <p id="mensaje-contador"></p>
+        </section>
+
+        <!-- EVENTOS -->
+        <section class="apartado">
+            <p class="etiqueta">GUARDA LA FECHA</p>
+            <h2>Detalles del evento</h2>
+
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>🕊️ Ceremonia</h3>
+                    <p>
+                        Fecha: 13/marzo/2027<br>
+                        Hora: <br>
+                        Lugar: Parroquia San Francisco de Asis<br>Tepeapulco Hgo
+                    </p>
+                    <a href="https://maps.app.goo.gl/pg4JyofdN7RDEjjL6?g_st=aw" target="_blank" rel="noopener">
+                        Ver ubicación
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>🥂 Recepción</h3>
+                    <p>
+                        Fecha: 13/marzo/2027<br>
+                        Hora: <br>
+                        Lugar: Salon Rincon de los deseos<br>Tepeapulco Hgo
+                    </p>
+                    <a href="https://maps.app.goo.gl/ezRQVJuVLAs8g2Xd7?g_st=aw" target="_blank" rel="noopener">
+                        Ver ubicación
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- GALERÍA -->
+        <section class="apartado">
+            <p class="etiqueta">PEQUEÑOS GRANDES RECUERDOS</p>
+            <h2>Mi galería</h2>
+
+            <div class="galeria">
+                <img src="Imagenes/R1_1.jpeg" alt="Wendy Pamela">
+                <img src="Imagenes/R1.jpeg" alt="Wendy Pamela">
+                <img src="Imagenes/R3.jpeg" alt="Wendy Pamela">
+            </div>
+        </section>
+
+        <!-- PADRES Y PADRINOS -->
+        <section class="apartado">
+            <p class="etiqueta">CON MUCHO CARIÑO</p>
+            <h2>Mis seres queridos</h2>
+
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <h3>Mis padres</h3>
+                    <p>Wendy Cristal Hernandez Marquez<br>Jose Miguel Tellez Tellez</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Mis padrinos</h3>
+                    <p>Manuel Garcia Gutierrez<br>Marisela</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- VESTIMENTA -->
+        <section class="apartado">
+            <p class="etiqueta">UN TOQUE ESPECIAL</p>
+            <h2>Código de vestimenta</h2>
+            <h3>Vaquera</h3>
+            <p><img src="Imagenes/Sombrero.png" alt="Wendy Pamela" width="250" height="250"></p>
+            <p>Opcional, si deseas vestir de otra forma no hay problema</p>
+        </section>
+
+        <section class="apartado">
+            <h2>Lluvia de sobres</h2>
+                <img src="Imagenes/Sobre.png" alt="Wendy Pamela" width="250" height="250">
+            <p>
+                Tu presencia es mi mayor regalo<br>
+                pero si un obsequio me quieres dar<br>
+                en efectivo lo sabré apreciar<br>
+                gracias por acompañarnos
+            </p>
+        </section>
+
+         <section class="apartado">
+            <h2>WhatsApp</h2>
+            <p>
+                Comparte tus mejores momentos<br>de la fiesta conmigo.<br> Puedes enviarmelo al presionar este boton
+                <br>
+                <br>
+                <img src="Imagenes/mensaje.png" alt="Wendy Pamela" width="180" height="180">
+                <br>
+                <br>
+                <button id="btn-fotos" class="boton-foto" type="button">
+                    Envia tu mensaje
+                </button>
+            </p>
+            <div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>Wendy Pamela</h2>
+        <p>Mis XV años</p>
+        <p>¡Gracias por acompañarme!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
